@@ -8,6 +8,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 - The package compiles for iOS: the presentation context protocol had a wrong name. CI now also builds for iOS.
+- README: the install lines name a version that exists, and the quickstart compiles.
 
 ## [1.0.1] - 2026-10-12
 
