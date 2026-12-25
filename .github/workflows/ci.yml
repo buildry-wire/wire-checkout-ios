@@ -12,7 +12,7 @@ concurrency:
 jobs:
   test:
     name: build & test (macOS)
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
 
@@ -24,6 +24,10 @@ jobs:
 
       - name: Build
         run: swift build -v
+
+      # swift build and swift test cover macOS only: the presentation code needs an iOS build.
+      - name: Build for iOS
+        run: xcodebuild build -scheme WireCheckout -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO
 
       - name: Test
         run: swift test -v

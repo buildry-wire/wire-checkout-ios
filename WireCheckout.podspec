@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = "WireCheckout"
-  s.version          = "1.0.1"
+  s.version          = "1.0.2"
   s.summary          = "Client-side Swift SDK for presenting a Wire hosted checkout."
   s.description      = <<-DESC
     WireCheckout presents a Wire hosted checkout session in a secure in-app

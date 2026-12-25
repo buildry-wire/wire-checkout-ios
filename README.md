@@ -35,14 +35,14 @@ Or in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/buildry-wire/wire-checkout-ios", from: "0.1.0")
+    .package(url: "https://github.com/buildry-wire/wire-checkout-ios", from: "1.0.2")
 ]
 ```
 
 ### CocoaPods
 
 ```ruby
-pod 'WireCheckout', '~> 0.1'
+pod 'WireCheckout', '~> 1.0'
 ```
 
 ## Quickstart
@@ -64,7 +64,7 @@ let result = try await checkout.present(
 
 switch result.status {
 case .completed:
-    // result.paymentStatus == "succeeded"
+    print("paid:", result.paymentStatus)   // "succeeded"
 case .canceled:
     break
 case .failed:

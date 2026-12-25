@@ -141,7 +141,7 @@ extension WireCheckout {
 /// of the SDK stays platform-agnostic.
 @available(iOS 14.0, *)
 @MainActor
-final class WebAuthPresenter: NSObject, ASWebAuthenticationSessionPresentationContextProviding {
+final class WebAuthPresenter: NSObject, ASWebAuthenticationPresentationContextProviding {
     private let anchor: ASPresentationAnchor
     private var session: ASWebAuthenticationSession?
 
